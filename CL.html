@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>UCL 2025/26 Round of 16 – ESPN-Style Bracket</title>
+  <style>
+    body { 
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+      background: linear-gradient(to bottom, #0d1b2a, #1b263b); 
+      color: #f0f4f8; 
+      margin: 0; 
+      padding: 20px 10px; 
+    }
+    .container { max-width: 1400px; margin: 0 auto; text-align: center; }
+    h1 { color: #ff4d4d; margin: 20px 0; font-size: 2.2em; }
+    .intro { font-size: 1.1em; margin-bottom: 30px; color: #a0d6ff; }
+    
+    .bracket {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      flex-wrap: wrap;
+      position: relative;
+      padding: 40px 0;
+    }
+    
+    .side {
+      flex: 1;
+      min-width: 320px;
+      max-width: 45%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    
+    .match {
+      background: rgba(27, 38, 59, 0.9);
+      border: 2px solid #415a77;
+      border-radius: 10px;
+      padding: 15px;
+      margin: 35px 0;
+      position: relative;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.6);
+      transition: transform 0.2s;
+    }
+    .match:hover { transform: translateY(-5px); }
+    
+    .team { font-size: 1.1em; font-weight: bold; display: block; margin: 8px 0; }
+    .vs { color: #ff4d4d; font-size: 1.3em; margin: 5px 0; }
+    .info { font-size: 0.9em; color: #a0d6ff; margin-top: 10px; }
+    
+    /* Connectors */
+    .match::after {
+      content: '';
+      position: absolute;
+      right: -60px;
+      top: 50%;
+      width: 60px;
+      height: 3px;
+      background: #778da9;
+      transform: translateY(-50%);
+    }
+    .match:last-child::after { display: none; }
+    
+    .match::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: -35px;
+      width: 3px;
+      height: 70px;
+      background: #778da9;
+      transform: translateX(-50%);
+    }
+    .match:first-child::before { display: none; }
+    
+    /* Center flow hint */
+    .center-connector {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 1.5em;
+      color: #ffd700;
+      opacity: 0.6;
+      pointer-events: none;
+    }
+    
+    @media (max-width: 1000px) {
+      .bracket { flex-direction: column; gap: 20px; }
+      .match::after { display: none; } /* Hide horizontal on stack */
+      .side { max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>UEFA Champions League 2025/26 – Round of 16 Bracket</h1>
+    <p class="intro">
+      First legs: March 10–11, 2026 | Second legs: March 17–18, 2026 (21:00 CET standard).<br>
+      Seeded teams host second legs. Path to QF → SF → Final (30 May, Budapest).<br>
+      Odds are approximate 1st-leg moneyline (consensus from major books).
+    </p>
+
+    <div class="bracket">
+      <!-- Left Side (e.g., one path) -->
+      <div class="side">
+        <div class="match">
+          <span class="team">Galatasaray</span>
+          <span class="vs">vs</span>
+          <span class="team">Liverpool</span>
+          <div class="info">1st: 10 Mar | 2nd: 17 Mar<br>Liverpool fav (~ -175)</div>
+        </div>
+        <div class="match">
+          <span class="team">Atalanta</span>
+          <span class="vs">vs</span>
+          <span class="team">Bayern München</span>
+          <div class="info">1st: 10 Mar | 2nd: 18 Mar<br>Bayern heavy fav (~ -841)</div>
+        </div>
+        <div class="match">
+          <span class="team">Newcastle United</span>
+          <span class="vs">vs</span>
+          <span class="team">Barcelona</span>
+          <div class="info">1st: 10 Mar | 2nd: 18 Mar<br>Barcelona slight fav (~ +130)</div>
+        </div>
+        <div class="match">
+          <span class="team">Bayer Leverkusen</span>
+          <span class="vs">vs</span>
+          <span class="team">Arsenal</span>
+          <div class="info">1st: 11 Mar | 2nd: 17 Mar<br>Arsenal heavy fav (~ -175)</div>
+        </div>
+      </div>
+
+      <!-- Right Side (other path) -->
+      <div class="side">
+        <div class="match">
+          <span class="team">Atlético Madrid</span>
+          <span class="vs">vs</span>
+          <span class="team">Tottenham Hotspur</span>
+          <div class="info">1st: 10 Mar | 2nd: 18 Mar<br>Close (~ +185 / +129)</div>
+        </div>
+        <div class="match">
+          <span class="team">Paris Saint-Germain</span>
+          <span class="vs">vs</span>
+          <span class="team">Chelsea</span>
+          <div class="info">1st: 11 Mar | 2nd: 17 Mar<br>PSG fav (~ -133)</div>
+        </div>
+        <div class="match">
+          <span class="team">Real Madrid</span>
+          <span class="vs">vs</span>
+          <span class="team">Manchester City</span>
+          <div class="info">1st: 11 Mar | 2nd: 17 Mar<br>Man City slight fav (~ +145)</div>
+        </div>
+        <div class="match">
+          <span class="team">Bodø/Glimt</span>
+          <span class="vs">vs</span>
+          <span class="team">Sporting CP</span>
+          <div class="info">1st: 11 Mar | 2nd: 17 Mar<br>Sporting slight edge (~ +100–+163)</div>
+        </div>
+      </div>
+
+      <div class="center-connector">→ QF →</div>
+    </div>
+
+    <p style="margin-top: 40px; font-size: 0.95em; color: #ccc;">
+      Bracket flows left/right toward center (quarter-finals onward). Heavy favorites: Arsenal, Bayern, Liverpool.<br>
+      For live updates/scores: UEFA.com or ESPN.
+    </p>
+  </div>
+</body>
+</html>
